@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Macro y Meso lenguaje</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Macro Currículo: Lengua Castellana</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); }
+        .flip-card { perspective: 1000px; height: 180px; cursor: pointer; }
+        .flip-card-inner { position: relative; width: 100%; height: 100%; transition: transform 0.6s; transform-style: preserve-3d; }
+        .flip-card.flipped .flip-card-inner { transform: rotateY(180deg); }
+        .flip-card-front, .flip-card-back { position: absolute; width: 100%; height: 100%; backface-visibility: hidden; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 1.5rem; border-radius: 0.75rem; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); }
+        .flip-card-back { transform: rotateY(180deg); }
+        .macro-card { transition: all 0.4s ease; border-left: 5px solid; }
+        .macro-card:hover { transform: translateY(-8px); box-shadow: 0 20px 40px rgba(0,0,0,0.15); }
+        .icon-container { width: 70px; height: 70px; display: flex; align-items: center; justify-content: center; border-radius: 16px; margin-bottom: 20px; }
+        .unidad-table { width: 100%; border-collapse: separate; border-spacing: 0; background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .unidad-table th { background: linear-gradient(135deg, #4f46e5 0%, #3730a3 100%); color: white; font-weight: 600; padding: 16px; text-align: left; }
+        .unidad-table td { padding: 14px 16px; border-bottom: 1px solid #e5e7eb; vertical-align: top; }
+        .unidad-table tr:hover { background-color: #f9fafb; }
+        .nivel-badge { padding: 6px 12px; border-radius: 20px; font-size: 12px; font-weight: 600; white-space: nowrap; }
+        .nivel-emergente { background-color: #dbeafe; color: #1e40af; }
+        .nivel-inicial { background-color: #dcfce7; color: #166534; }
+        .nivel-analitico { background-color: #fef3c7; color: #92400e; }
+        .nivel-abstracto { background-color: #fce7f3; color: #9d174d; }
+        .planeacion-link { display: block; padding: 8px 12px; border-radius: 6px; font-size: 13px; font-weight: 500; text-align: center; transition: all 0.2s ease; margin-bottom: 5px; text-decoration: none; background-color: #3b82f6; color: white; }
+        .planeacion-link:hover { transform: translateY(-2px); box-shadow: 0 4px 8px rgba(0,0,0,0.1); background-color: #2563eb; }
+    </style>
+</head>
+<body class="gradient-bg min-h-screen p-4 sm:p-6 lg:p-8">
+    <div class="w-full max-w-7xl mx-auto bg-white rounded-2xl shadow-2xl p-6 sm:p-8 md:p-12">
+
+        <!-- TÍTULO PRINCIPAL -->
+        <header class="text-center mb-10 md:mb-16">
+            <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-800 tracking-tight">MACRO CURRÍCULO LENGUA CASTELLANA</h1>
+            <p class="mt-2 text-lg sm:text-xl text-gray-600">IED EVELYN ABUCHAIBE DE DAES</p>
+        </header>
+
+        <!-- MISIÓN DEL DEPARTAMENTO -->
+        <div class="mb-12">
+            <h2 class="font-semibold text-teal-800 text-xl mb-3 text-center">Misión del Departamento</h2>
+            <div class="bg-teal-50 border-2 border-teal-200 rounded-xl p-6">
+                <p class="text-gray-700 text-center italic">
+                    "PORQUE la misión institucional nos encarga desarrollar autonomía, pensamiento crítico y la capacidad de crear soluciones sostenibles a retos locales y globales, EL DEPARTAMENTO DE Lengua Castellana desarrolla la competencia comunicativa experta en la lengua materna, PARA que los estudiantes usen el lenguaje como una herramienta de precisión para investigar, construir argumentos, colaborar y liderar proyectos de impacto en su comunidad".
+                </p>
+            </div>
+        </div>
+
+        <!-- NAVEGACIÓN RÁPIDA -->
+        <div class="mb-12">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 text-center">Navegación Rápida</h2>
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
+                <a href="#vision" class="nav-card bg-yellow-50 hover:bg-yellow-100 p-4 rounded-lg text-center transition-all duration-300 border-2 border-yellow-200">
+                    <i class="fas fa-lightbulb text-yellow-500 text-xl mb-2"></i>
+                    <p class="font-semibold text-yellow-700">Visión</p>
+                </a>
+                <a href="#lentes" class="nav-card bg-blue-50 hover:bg-blue-100 p-4 rounded-lg text-center transition-all duration-300 border-2 border-blue-200">
+                    <i class="fas fa-search text-blue-500 text-xl mb-2"></i>
+                    <p class="font-semibold text-blue-700">Lentes</p>
+                </a>
+                <a href="#macro-competencias" class="nav-card bg-indigo-50 hover:bg-indigo-100 p-4 rounded-lg text-center transition-all duration-300 border-2 border-indigo-200">
+                    <i class="fas fa-cogs text-indigo-500 text-xl mb-2"></i>
+                    <p class="font-semibold text-indigo-700">Macro-Competencias</p>
+                </a>
+                <a href="#grandes-ideas" class="nav-card bg-teal-50 hover:bg-teal-100 p-4 rounded-lg text-center transition-all duration-300 border-2 border-teal-200">
+                    <i class="fas fa-brain text-teal-500 text-xl mb-2"></i>
+                    <p class="font-semibold text-teal-700">Grandes Ideas</p>
+                </a>
+                <a href="#unidades" class="nav-card bg-purple-50 hover:bg-purple-100 p-4 rounded-lg text-center transition-all duration-300 border-2 border-purple-200">
+                    <i class="fas fa-book-open text-purple-500 text-xl mb-2"></i>
+                    <p class="font-semibold text-purple-700">Unidades</p>
+                </a>
+            </div>
+        </div>
+
+        <!-- VISIÓN DE LA DISCIPLINA -->
+        <div id="vision" class="mt-12 mb-20">
+            <h2 class="font-semibold text-yellow-800 text-2xl mb-6 text-center">Visión de la Disciplina: ¿Por Qué el Lenguaje? 💡</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 text-center min-h-[250px]">
+                
+                <!-- Tarjeta 1: Dar Poder -->
+                <div class="flip-card col-span-1" onclick="this.classList.toggle('flipped')">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front bg-yellow-50 border-2 border-yellow-200">
+                            <svg class="h-10 w-10 text-yellow-600 mx-auto mb-3" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"/></svg>
+                            <h3 class="font-bold text-yellow-900 text-xl">Dar Poder</h3>
+                            <p class="text-xs text-gray-600 mt-2 italic font-medium">Haz clic para descubrir la visión</p>
+                        </div>
+                        <div class="flip-card-back bg-yellow-100 border-2 border-yellow-300">
+                            <p class="text-sm text-gray-700 font-medium mt-1">El lenguaje se convierte en su herramienta para **pensar, cuestionar y construir sentido**, para expresar su voz con claridad, empatía y propósito.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 2: Inspirar -->
+                <div class="flip-card col-span-1" onclick="this.classList.toggle('flipped')">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front bg-yellow-50 border-2 border-yellow-200">
+                           <svg class="h-10 w-10 text-yellow-600 mx-auto mb-3" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" /></svg>
+                           <h3 class="font-bold text-yellow-900 text-xl">Inspirar</h3>
+                           <p class="text-xs text-gray-600 mt-2 italic font-medium">Haz clic para descubrir la visión</p>
+                        </div>
+                        <div class="flip-card-back bg-yellow-100 border-2 border-yellow-300">
+                            <p class="text-sm text-gray-700 font-medium mt-1">Les inspira al revelar cómo las **palabras, las historias y los discursos** moldean nuestra comprensión de nosotros mismos, de los demás y de la sociedad.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 3: Formar a Futuro -->
+                <div class="flip-card col-span-1" onclick="this.classList.toggle('flipped')">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front bg-yellow-50 border-2 border-yellow-200">
+                            <svg class="h-10 w-10 text-yellow-600 mx-auto mb-3" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v.01M12 6v-1m0-1V4m0 2.01V8m0 0h.01M12 5h.01M12 5h-.01M12 8h.01M12 8h-.01M12 5h.01M12 5h-.01" /></svg>
+                            <h3 class="font-bold text-yellow-900 text-xl">Formar a Futuro</h3>
+                            <p class="text-xs text-gray-600 mt-2 italic font-medium">Haz clic para descubrir la visión</p>
+                        </div>
+                        <div class="flip-card-back bg-yellow-100 border-2 border-yellow-300">
+                            <p class="text-sm text-gray-700 font-medium mt-1">Esperamos que continúen **leyendo el mundo con mirada crítica y sensible**, comunicándose con rigor y respeto, y usando su voz para defender la verdad, la justicia y la dignidad humana.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 4: Transformar con Ética -->
+                <div class="flip-card col-span-1" onclick="this.classList.toggle('flipped')">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front bg-yellow-50 border-2 border-yellow-200">
+                            <svg class="h-10 w-10 text-yellow-600 mx-auto mb-3" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" > <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" /> </svg>
+                            <h3 class="font-bold text-yellow-900 text-xl">Transformar con Ética</h3>
+                            <p class="text-xs text-gray-600 mt-2 italic font-medium">Haz clic para descubrir la visión</p>
+                        </div>
+                        <div class="flip-card-back bg-yellow-100 border-2 border-yellow-300">
+                            <p class="text-sm text-gray-700 font-medium mt-1">Les invita a usar el lenguaje como **fuerza creadora y responsable**, consciente de que toda palabra tiene impacto ético y potencial para la transformación.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- LENTES CONCEPTUALES -->
+        <div id="lentes" class="mt-20 mb-12 md:mb-20">
+            <h2 class="text-3xl sm:text-4xl font-bold text-gray-800 text-center mb-10">Lentes Conceptuales</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Lente 1: La Lupa -->
+                <div class="bg-blue-50 border-2 border-blue-200 rounded-xl p-6 text-center transform hover:scale-105 transition-transform duration-300">
+                    <div class="flex justify-center mb-4">
+                        <svg class="h-16 w-16 text-blue-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+                        </svg>
+                    </div>
+                    <h2 class="text-2xl font-bold text-blue-800 mb-2">La Lupa 🔎</h2>
+                    <h3 class="text-lg font-semibold text-blue-700 mb-4">Construcción de Significado (CS)</h3>
+                    <p class="text-gray-700 mb-4">Nos permite mirar **DENTRO** del texto para analizar las elecciones del autor (palabras, estructura, imágenes) y entender **CÓMO** funciona el mensaje.</p>
+                    <div class="bg-blue-100 rounded-lg p-3 mt-3">
+                        <p class="text-sm text-blue-800 font-medium">Se usa para leer un artículo científico, una infografía, una columna de opinión o un meme.</p>
+                    </div>
+                </div>
+    
+                <!-- Lente 2: La Brújula -->
+                <div class="bg-green-50 border-2 border-green-200 rounded-xl p-6 text-center transform hover:scale-105 transition-transform duration-300">
+                    <div class="flex justify-center mb-4">
+                        <svg class="h-16 w-16 text-green-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m0 13.5V21M3.75 12H6m12 0h2.25M5.106 5.106l1.768 1.768m10.26 10.26 1.768 1.768M5.106 18.894l1.768-1.768m10.26-10.26 1.768-1.768" />
+                            <path stroke-linecap="round" stroke-linejoin="round" d="m15 12-3 9-3-9 3-9 3 9Z" />
+                        </svg>
+                    </div>
+                    <h2 class="text-2xl font-bold text-green-800 mb-2">La Brújula 🧭</h2>
+                    <h3 class="text-lg font-semibold text-green-700 mb-4">Propósito y Audiencia (PA)</h3>
+                    <p class="text-gray-700 mb-4">Nos ayuda a orientar la comunicación y mirar **HACIA ADELANTE**, definiendo **PARA QUÉ** creamos un mensaje y **PARA QUIÉN** es, adaptándolo para ser efectivo.</p>
+                    <div class="bg-green-100 rounded-lg p-3 mt-3">
+                        <p class="text-sm text-green-800 font-medium">Se activa al redactar una petición comunitaria, un correo formal, un informe académico o un guión.</p>
+                    </div>
+                </div>
+    
+                <!-- Lente 3: El Mapa -->
+                <div class="bg-yellow-50 border-2 border-yellow-200 rounded-xl p-6 text-center transform hover:scale-105 transition-transform duration-300">
+                    <div class="flex justify-center mb-4">
+                           <svg class="h-16 w-16 text-yellow-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 6.75V15m6-6v8.25m.503-6.998 4.277-1.948a.75.75 0 0 1 .966.966l-1.948 4.277M6.75 18.25h8.25a.75.75 0 0 0 .75-.75V9a.75.75 0 0 0-.75-.75H6.75a.75.75 0 0 0-.75.75v8.5c0 .414.336.75.75.75Z" />
+                            </svg>
+                    </div>
+                    <h2 class="text-2xl font-bold text-yellow-800 mb-2">El Mapa 🗺️</h2>
+                    <h3 class="text-lg font-semibold text-yellow-700 mb-4">Contexto e Interpretación (CI)</h3>
+                    <p class="text-gray-700 mb-4">Nos permite ver el panorama completo, mirando **ALREDEDOR** del texto para entender cómo la cultura, la época, el lugar y las perspectivas influyen en **QUÉ** significa.</p>
+                    <div class="bg-yellow-100 rounded-lg p-3 mt-3">
+                        <p class="text-sm text-yellow-800 font-medium">Permite interpretar noticias, discursos públicos, narrativas culturales e interacciones en redes sociales.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- MACRO-COMPETENCIAS DISCIPLINARES -->
+        <div id="macro-competencias" class="mb-20">
+            <header class="text-center mb-12">
+                <h2 class="text-3xl sm:text-4xl font-bold text-gray-800 tracking-tight">MACRO-COMPETENCIAS DISCIPLINARES</h2>
+                <p class="mt-3 text-lg text-gray-600 max-w-4xl mx-auto">
+                    Las capacidades superiores que el área desarrolla continuamente desde Transición hasta 11°
+                </p>
+            </header>
+
+            <!-- Macro A -->
+            <div class="macro-card bg-gradient-to-r from-blue-50 to-indigo-50 border-l-4 border-blue-500 rounded-xl p-6 mb-8 shadow-lg">
+                <div class="flex flex-col md:flex-row items-start">
+                    <div class="md:w-1/4 mb-6 md:mb-0 md:mr-8">
+                        <div class="flex items-center mb-4">
+                            <div class="icon-container bg-blue-100">
+                                <i class="fas fa-search text-blue-600 text-3xl"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h3 class="text-2xl font-bold text-blue-800">MACRO A</h3>
+                                <div class="inline-block px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-sm font-semibold mt-2">
+                                    Comprensión e interpretación
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="md:w-3/4">
+                        <h4 class="text-xl font-bold text-gray-800 mb-3">Comprensión e interpretación de textos multimodales</h4>
+                        <p class="text-gray-700 mb-4">
+                            Leer, comprender e interpretar textos orales, escritos y multimodales. El estudiante comprende, relaciona y evalúa ideas en textos orales, escritos, visuales y multimodales. Analiza estructura, propósito, evidencias, perspectivas y representaciones culturales para construir interpretaciones fundamentadas.
+                        </p>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                            <div>
+                                <h5 class="font-semibold text-gray-700 mb-2 flex items-center">
+                                    <i class="fas fa-user-graduate text-blue-500 mr-2"></i>
+                                    Se ve en el estudiante cuando:
+                                </h5>
+                                <ul class="text-gray-600 text-sm list-disc pl-5 space-y-1">
+                                    <li>Identifica y organiza ideas explícitas e implícitas</li>
+                                    <li>Analiza estructura y relaciones lógicas</li>
+                                    <li>Evalúa evidencia y confiabilidad</li>
+                                    <li>Contrasta perspectivas diversas</li>
+                                    <li>Formula interpretaciones propias</li>
+                                </ul>
+                            </div>
+                            
+                            <div>
+                                <h5 class="font-semibold text-gray-700 mb-2 flex items-center">
+                                    <i class="fas fa-link text-blue-500 mr-2"></i>
+                                    Conectado con:
+                                </h5>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-xs font-medium">
+                                        Lente: Construcción de Significado
+                                    </span>
+                                    <span class="px-3 py-1 bg-teal-100 text-teal-700 rounded-full text-xs font-medium">
+                                        GI 1: Construcción de significado
+                                    </span>
+                                    <span class="px-3 py-1 bg-purple-100 text-purple-700 rounded-full text-xs font-medium">
+                                        GI 4: Participación ética
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Macro B -->
+            <div class="macro-card bg-gradient-to-r from-green-50 to-emerald-50 border-l-4 border-green-500 rounded-xl p-6 mb-8 shadow-lg">
+                <div class="flex flex-col md:flex-row items-start">
+                    <div class="md:w-1/4 mb-6 md:mb-0 md:mr-8">
+                        <div class="flex items-center mb-4">
+                            <div class="icon-container bg-green-100">
+                                <i class="fas fa-comments text-green-600 text-3xl"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h3 class="text-2xl font-bold text-green-800">MACRO B</h3>
+                                <div class="inline-block px-3 py-1 bg-green-100 text-green-700 rounded-full text-sm font-semibold mt-2">
+                                    Comunicación estratégica
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="md:w-3/4">
+                        <h4 class="text-xl font-bold text-gray-800 mb-3">Comunicación estratégica y producción textual</h4>
+                        <p class="text-gray-700 mb-4">
+                            El estudiante comunica ideas de manera estratégica, clara y efectiva según propósito, audiencia, género y contexto. Diseña, planifica, revisa y produce textos orales, escritos y multimodales con cohesión, coherencia, evidencia y estilo intencionado.
+                        </p>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                            <div>
+                                <h5 class="font-semibold text-gray-700 mb-2 flex items-center">
+                                    <i class="fas fa-user-graduate text-green-500 mr-2"></i>
+                                    Se ve en el estudiante cuando:
+                                </h5>
+                                <ul class="text-gray-600 text-sm list-disc pl-5 space-y-1">
+                                    <li>Planifica su comunicación según propósito</li>
+                                    <li>Selecciona género y estructura adecuada</li>
+                                    <li>Organiza ideas de forma lógica y coherente</li>
+                                    <li>Usa evidencia y recursos retóricos</li>
+                                    <li>Produce formatos multimodales</li>
+                                </ul>
+                            </div>
+                            
+                            <div>
+                                <h5 class="font-semibold text-gray-800 mb-2 flex items-center">
+                                    <i class="fas fa-link text-green-500 mr-2"></i>
+                                    Conectado con:
+                                </h5>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="px-3 py-1 bg-green-100 text-green-700 rounded-full text-xs font-medium">
+                                        Lente: Propósito y Audiencia
+                                    </span>
+                                    <span class="px-3 py-1 bg-teal-100 text-teal-700 rounded-full text-xs font-medium">
+                                        GI 2: Propósito y audiencia
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Macro C -->
+            <div class="macro-card bg-gradient-to-r from-yellow-50 to-amber-50 border-l-4 border-yellow-500 rounded-xl p-6 mb-8 shadow-lg">
+                <div class="flex flex-col md:flex-row items-start">
+                    <div class="md:w-1/4 mb-6 md:mb-0 md:mr-8">
+                        <div class="flex items-center mb-4">
+                            <div class="icon-container bg-yellow-100">
+                                <i class="fas fa-book-open text-yellow-600 text-3xl"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h3 class="text-2xl font-bold text-yellow-800">MACRO C</h3>
+                                <div class="inline-block px-3 py-1 bg-yellow-100 text-yellow-700 rounded-full text-sm font-semibold mt-2">
+                                    Pensamiento estético
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="md:w-3/4">
+                        <h4 class="text-xl font-bold text-gray-800 mb-3">Lectura literaria y pensamiento estético</h4>
+                        <p class="text-gray-700 mb-4">
+                            Lee, disfruta y analiza textos literarios, construyendo interpretaciones personales fundamentadas. Analiza la dimensión estética, simbólica, emocional y cultural de obras literarias. Comprende cómo la literatura expresa visiones del mundo, tensiona experiencias humanas y promueve la sensibilidad estética.
+                        </p>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                            <div>
+                                <h5 class="font-semibold text-gray-700 mb-2 flex items-center">
+                                    <i class="fas fa-user-graduate text-yellow-500 mr-2"></i>
+                                    Se ve en el estudiante cuando:
+                                </h5>
+                                <ul class="text-gray-600 text-sm list-disc pl-5 space-y-1">
+                                    <li>Analiza recursos literarios y poéticos</li>
+                                    <li>Interpreta símbolos, motivos y temas</li>
+                                    <li>Relaciona obras con contextos culturales</li>
+                                    <li>Formula interpretaciones profundas</li>
+                                    <li>Dialoga sobre literatura de forma fundamentada</li>
+                                </ul>
+                            </div>
+                            
+                            <div>
+                                <h5 class="font-semibold text-gray-700 mb-2 flex items-center">
+                                    <i class="fas fa-link text-yellow-500 mr-2"></i>
+                                    Conectado con:
+                                </h5>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="px-3 py-1 bg-yellow-100 text-yellow-700 rounded-full text-xs font-medium">
+                                        Lente: Contexto e Interpretación
+                                    </span>
+                                    <span class="px-3 py-1 bg-teal-100 text-teal-700 rounded-full text-xs font-medium">
+                                        GI 3: Contexto cultural
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Macro D -->
+            <div class="macro-card bg-gradient-to-r from-purple-50 to-pink-50 border-l-4 border-purple-500 rounded-xl p-6 mb-8 shadow-lg">
+                <div class="flex flex-col md:flex-row items-start">
+                    <div class="md:w-1/4 mb-6 md:mb-0 md:mr-8">
+                        <div class="flex items-center mb-4">
+                            <div class="icon-container bg-purple-100">
+                                <i class="fas fa-globe text-purple-600 text-3xl"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h3 class="text-2xl font-bold text-purple-800">MACRO D</h3>
+                                <div class="inline-block px-3 py-1 bg-purple-100 text-purple-700 rounded-full text-sm font-semibold mt-2">
+                                    Ciudadanía mediática
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="md:w-3/4">
+                        <h4 class="text-xl font-bold text-gray-800 mb-3">Ciudadanía mediática y ética de la comunicación</h4>
+                        <p class="text-gray-700 mb-4">
+                            Analiza críticamente discursos mediáticos y participa en interacciones comunicativas respetuosas y responsables, evaluando intenciones, representaciones, sesgos y efectos sociales. Reconoce el impacto ético del lenguaje en contextos presenciales y digitales.
+                        </p>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                            <div>
+                                <h5 class="font-semibold text-gray-700 mb-2 flex items-center">
+                                    <i class="fas fa-user-graduate text-purple-500 mr-2"></i>
+                                    Se ve en el estudiante cuando:
+                                </h5>
+                                <ul class="text-gray-600 text-sm list-disc pl-5 space-y-1">
+                                    <li>Analiza discursos públicos y digitales</li>
+                                    <li>Identifica estereotipos, sesgos y manipulación</li>
+                                    <li>Evalúa implicaciones éticas del mensaje</li>
+                                    <li>Participa con respeto y responsabilidad</li>
+                                    <li>Usa información de forma ética</li>
+                                </ul>
+                            </div>
+                            
+                            <div>
+                                <h5 class="font-semibold text-gray-700 mb-2 flex items-center">
+                                    <i class="fas fa-link text-purple-500 mr-2"></i>
+                                    Conectado con:
+                                </h5>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="px-3 py-1 bg-purple-100 text-purple-700 rounded-full text-xs font-medium">
+                                        Lente: Contexto e Interpretación
+                                    </span>
+                                    <span class="px-3 py-1 bg-teal-100 text-teal-700 rounded-full text-xs font-medium">
+                                        GI 4: Participación ética
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Resumen de las Macro-Competencias -->
+            <div class="bg-gradient-to-r from-gray-50 to-gray-100 rounded-xl p-6 border border-gray-200">
+                <h4 class="text-xl font-bold text-gray-800 mb-4 text-center">📊 ¿Para qué sirven las Macro-Competencias?</h4>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <ul class="text-gray-700 space-y-3">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                                <span>Son ejes articuladores del currículo T-11</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                                <span>Permiten observar la coherencia vertical del área</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                                <span>Integran conocimientos, habilidades, actitudes y disposiciones</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <ul class="text-gray-700 space-y-3">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                                <span>Promueven comprensión integrada del lenguaje como práctica social</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                                <span>Orientan la enseñanza hacia desempeños auténticos</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                                <span>Garantizan que los estudiantes sean lectores críticos y ciudadanos éticos</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- GRANDES IDEAS -->
+        <div id="grandes-ideas" class="bg-teal-50 border-2 border-teal-200 rounded-xl p-8 mb-12 md:mb-20">
+            <header class="text-center mb-10">
+                <h2 class="text-3xl sm:text-4xl font-bold text-teal-800 tracking-tight">GRANDES IDEAS</h2>
+                <p class="mt-3 text-lg text-teal-700 max-w-3xl mx-auto">Son las comprensiones profundas que conectan las Grandes Ideas Institucionales con la disciplina del Lenguaje.</p>
+            </header>
+            <div class="grid grid-cols-1 gap-6">
+                <!-- GI 1 -->
+                <div class="bg-white p-6 rounded-lg border border-teal-200">
+                    <div class="flex items-start">
+                        <div class="flex-shrink-0 mr-4">
+                            <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center">
+                                <span class="text-blue-600 font-bold text-lg">GI 1</span>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-gray-800 text-xl mb-3">El significado se construye mediante decisiones de autor y nuestras interpretaciones.</h3>
+                            <p class="text-gray-700 mb-4">Comprender implica analizar cómo está hecho un texto y cómo distintos lectores interpretan ese significado desde sus experiencias, identidades y marcos culturales.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- GI 2 -->
+                <div class="bg-white p-6 rounded-lg border border-teal-200">
+                    <div class="flex items-start">
+                        <div class="flex-shrink-0 mr-4">
+                            <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center">
+                                <span class="text-green-600 font-bold text-lg">GI 2</span>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-gray-800 text-xl mb-3">Toda comunicación depende del propósito y la audiencia.</h3>
+                            <p class="text-gray-700 mb-4">Los mensajes con impacto son el resultado de decisiones estratégicas y conscientes.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- GI 3 -->
+                <div class="bg-white p-6 rounded-lg border border-teal-200">
+                    <div class="flex items-start">
+                        <div class="flex-shrink-0 mr-4">
+                            <div class="w-12 h-12 bg-yellow-100 rounded-full flex items-center justify-center">
+                                <span class="text-yellow-600 font-bold text-lg">GI 3</span>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-gray-800 text-xl mb-3">Todo texto está situado en un contexto cultural que condiciona su significado.</h3>
+                            <p class="text-gray-700 mb-4">Los textos nunca aparecen aislados: están atravesados por el tiempo, la cultura, los medios, las identidades y las relaciones de poder.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- GI 4 -->
+                <div class="bg-white p-6 rounded-lg border border-teal-200">
+                    <div class="flex items-start">
+                        <div class="flex-shrink-0 mr-4">
+                            <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center">
+                                <span class="text-purple-600 font-bold text-lg">GI 4</span>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-gray-800 text-xl mb-3">El lenguaje es una herramienta para participar ética y críticamente en lo público.</h3>
+                            <p class="text-gray-700 mb-4">Transformar con Ética: Les invita a usar el lenguaje como fuerza creadora y responsable.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- UNIDADES Y DOCUMENTOS INSTITUCIONALES -->
+        <div id="unidades" class="mb-20">
+            <header class="text-center mb-12">
+                <h2 class="text-3xl sm:text-4xl font-bold text-gray-800 tracking-tight">📚 UNIDADES Y DOCUMENTOS INSTITUCIONALES</h2>
+                <p class="mt-3 text-lg text-gray-600 max-w-3xl mx-auto">
+                    Acceso completo a todas las unidades organizadas por niveles y documentos clave del área
+                </p>
+            </header>
+
+            <!-- Tabla de Unidades (SOLO ENLACE A PLANEACIÓN, sin resumen) -->
+            <div class="bg-white rounded-2xl shadow-xl p-6 mb-12">
+                <h3 class="text-2xl font-bold text-gray-800 mb-6">Planeaciones Unidad 1 por Grado</h3>
+                <div class="overflow-x-auto">
+                    <table class="unidad-table">
+                        <thead>
+                            <tr>
+                                <th>Nivel</th>
+                                <th>Grado</th>
+                                <th>Unidad 1</th>
+                                <th>Enlace a Planeación</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Nivel Emergente -->
+                            <tr>
+                                <td rowspan="4" class="font-bold">
+                                    <div class="nivel-badge nivel-emergente">Emergente</div>
+                                </td>
+                                <td>Transición</td>
+                                <td>Por definir</td>
+                                <td>
+                                    <a href="https://docs.google.com/document/d/1YW9QCG-et3IJ5albjso7ux5nPF5HG332eLhPgjjjG_s/edit?usp=sharing" target="_blank" class="planeacion-link">
+                                        <i class="fas fa-file-alt mr-1"></i> Ver planeación
+                                    </a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>1°</td>
+                                <td>Yo cuento lo que vivo (Historias que puedo decir y mostrar)</td>
+                                <td>
+                                    <a href="https://docs.google.com/document/d/1xGFfUUAfZa1RXVElNOvVkOggKCwJnPD_ArxqNcv-5Ds/edit?usp=sharing" target="_blank" class="planeacion-link">
+                                        <i class="fas fa-file-alt mr-1"></i> Ver planeación
+                                    </a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>2°</td>
+                                <td>Historias que recuerdo, historias que cuento</td>
+                                <td>
+                                    <a href="https://docs.google.com/document/d/1kIfW3B8OaGyZzt1Q50heRS2xxuwc1t1aAxgbWX2GbmM/edit?usp=sharing" target="_blank" class="planeacion-link">
+                                        <i class="fas fa-file-alt mr-1"></i> Ver planeación
+                                    </a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>3°</td>
+                                <td>Mis historias cobran vida (Pequeños relatos)</td>
+                                <td>
+                                    <a href="https://docs.google.com/document/d/16CaS1J_BxsB3PUME8FgyEbPXFDOWoB6PjFV2HDh3hkw/edit?usp=sharing" target="_blank" class="planeacion-link">
+                                        <i class="fas fa-file-alt mr-1"></i> Ver planeación
+                                    </a>
+                                </td>
+                            </tr>
+
+                            <!-- Nivel Analítico Inicial -->
+                            <tr>
+                                <td rowspan="3" class="font-bold">
+                                    <div class="nivel-badge nivel-inicial">Analítico inicial</div>
+                                </td>
+                                <td>4°</td>
+                                <td>Comunicamos para ayudar (Manos que enseñan)</td>
+                                <td>
+                                    <a href="https://docs.google.com/document/d/1JfuGofCB2zFTWxvV93RgZyerk4ZkjGedMsCsblzOCno/edit?usp=sharing" target="_blank" class="planeacion-link">
+                                        <i class="fas fa-file-alt mr-1"></i> Ver planeación
+                                    </a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>5°</td>
+                                <td>Historias que nos hacen únicos (Así me cuento)</td>
+                                <td>
+                                    <a href="https://docs.google.com/document/d/1tLFwcI0Dm5e9VNEDAkQDS2myAjCu--g1LHCa9H44Hqs/edit?usp=sharing" target="_blank" class="planeacion-link">
+                                        <i class="fas fa-file-alt mr-1"></i> Ver planeación
+                                    </a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>6°</td>
+                                <td>Historias que nos hablan: construyendo el significado de nuestras identidades</td>
+                                <td>
+                                    <a href="https://docs.google.com/document/d/16OmSUnySKUi-5U1BVfGzzGZIbhst-PZI3Zm1IpciNGQ/edit?usp=sharing" target="_blank" class="planeacion-link">
+                                        <i class="fas fa-file-alt mr-1"></i> Ver planeación
+                                    </a>
+                                </td>
+                            </tr>
+
+                            <!-- Nivel Analítico Relacional -->
+                            <tr>
+                                <td rowspan="3" class="font-bold">
+                                    <div class="nivel-badge nivel-analitico">Analítico relacional</div>
+                                </td>
+                                <td>7°</td>
+                                <td>Comunicamos para convivir: campañas escolares con propósito</td>
+                                <td>
+                                    <a href="https://docs.google.com/document/d/1TO849GUtzR8M5tXGL-U3sM2l2PbaJ8IoUMmlbomaO78/edit?usp=sharing" target="_blank" class="planeacion-link">
+                                        <i class="fas fa-file-alt mr-1"></i> Ver planeación
+                                    </a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>8°</td>
+                                <td>Noticias que nos afectan: ¿Verdad o influencia en nuestro barrio?</td>
+                                <td>
+                                    <a href="https://docs.google.com/document/d/1ipH_mquhWQNv8O2FJn1OFKyik361GPJtV_2e1xx10y4/edit?usp=sharing" target="_blank" class="planeacion-link">
+                                        <i class="fas fa-file-alt mr-1"></i> Ver planeación
+                                    </a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>9°</td>
+                                <td>El poder del lenguaje en la escuela: discursos públicos sobre el uso del celular</td>
+                                <td>
+                                    <a href="https://docs.google.com/document/d/1Czc2YjNJ-EMInPsnAQCpPALCuwAvqn5YkuiUH2c3BbM/edit?usp=sharing" target="_blank" class="planeacion-link">
+                                        <i class="fas fa-file-alt mr-1"></i> Ver planeación
+                                    </a>
+                                </td>
+                            </tr>
+
+                            <!-- Nivel Abstracto y Estratégico -->
+                            <tr>
+                                <td rowspan="2" class="font-bold">
+                                    <div class="nivel-badge nivel-abstracto">Abstracto y estratégico</div>
+                                </td>
+                                <td>10°</td>
+                                <td>Discursos públicos, salud mental y presiones digitales</td>
+                                <td>
+                                    <a href="https://docs.google.com/document/d/1yMDLUHSH8x4ZGB-T5m76eAiz5tSUYbr7QAw8E_dmK18/edit?usp=sharing" target="_blank" class="planeacion-link">
+                                        <i class="fas fa-file-alt mr-1"></i> Ver planeación
+                                    </a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>11°</td>
+                                <td>Discursos de Poder: ¿Quién controla la interpretación pública?</td>
+                                <td>
+                                    <a href="https://docs.google.com/document/d/1dtDqBZcUFV6uA4jSDpLX5T__hsqVgL7swRVPbS8k5xM/edit?usp=sharing" target="_blank" class="planeacion-link">
+                                        <i class="fas fa-file-alt mr-1"></i> Ver planeación
+                                    </a>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <!-- Nota sobre enlaces -->
+                <div class="mt-6 p-4 bg-yellow-50 border border-yellow-200 rounded-lg">
+                    <p class="text-sm text-yellow-800">
+                        <i class="fas fa-info-circle mr-2"></i>
+                        <strong>Nota:</strong> La tabla está completamente actualizada con los enlaces a las planeaciones de la Unidad 1 para todos los grados de Transición a 11°.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Documentos Institucionales -->
+            <div class="bg-gradient-to-r from-blue-50 to-indigo-50 border-2 border-blue-200 rounded-2xl p-8">
+                <h3 class="text-2xl font-bold text-gray-800 mb-6">📄 Documentos Institucionales</h3>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                    <!-- Documento 1 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300">
+                        <div class="flex items-start mb-4">
+                            <div class="flex-shrink-0 w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-lightbulb text-blue-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-bold text-gray-800 mb-1">Grandes Ideas</h4>
+                                <p class="text-gray-600 text-sm">Documento completo de las Grandes Ideas del área</p>
+                            </div>
+                        </div>
+                        <a href="#" 
+                           target="_blank"
+                           class="inline-flex items-center text-blue-600 font-medium hover:text-blue-800">
+                            <span>Ver documento</span>
+                            <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+
+                    <!-- Documento 2 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300">
+                        <div class="flex items-start mb-4">
+                            <div class="flex-shrink-0 w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-search text-green-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-bold text-gray-800 mb-1">Lentes Conceptuales</h4>
+                                <p class="text-gray-600 text-sm">Guía completa de los lentes disciplinares</p>
+                            </div>
+                        </div>
+                        <a href="#" 
+                           target="_blank"
+                           class="inline-flex items-center text-green-600 font-medium hover:text-green-800">
+                            <span>Ver documento</span>
+                            <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+
+                    <!-- Documento 3 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300">
+                        <div class="flex items-start mb-4">
+                            <div class="flex-shrink-0 w-12 h-12 bg-yellow-100 rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-chart-line text-yellow-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-bold text-gray-800 mb-1">Rúbrica Longitudinal de Macro Competencias</h4>
+                                <p class="text-gray-600 text-sm">Evaluación progresiva de las macro-competencias</p>
+                            </div>
+                        </div>
+                        <a href="#" 
+                           target="_blank"
+                           class="inline-flex items-center text-yellow-600 font-medium hover:text-yellow-800">
+                            <span>Ver documento</span>
+                            <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+
+                    <!-- Documento 4 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300">
+                        <div class="flex items-start mb-4">
+                            <div class="flex-shrink-0 w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-book text-purple-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-bold text-gray-800 mb-1">Macro Currículo de Lenguaje</h4>
+                                <p class="text-gray-600 text-sm">Documento completo del macro currículo</p>
+                            </div>
+                        </div>
+                        <a href="#" 
+                           target="_blank"
+                           class="inline-flex items-center text-purple-600 font-medium hover:text-purple-800">
+                            <span>Ver documento</span>
+                            <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Asistente IA -->
+                <div class="mt-8 pt-6 border-t border-blue-200">
+                    <div class="bg-gradient-to-r from-purple-50 to-pink-50 border-2 border-purple-200 rounded-xl p-6">
+                        <div class="flex flex-col md:flex-row items-center justify-between">
+                            <div class="text-left mb-4 md:mb-0 md:mr-6">
+                                <h4 class="text-xl font-bold text-purple-800 mb-2">🤖 Asistente IA para Profesores</h4>
+                                <p class="text-gray-700 mb-2">Herramienta inteligente para planificación y recursos didácticos</p>
+                                <div class="flex items-center">
+                                    <i class="fas fa-robot text-purple-500 mr-2"></i>
+                                    <span class="text-sm text-gray-600">Acceso exclusivo para docentes</span>
+                                </div>
+                            </div>
+                            <div class="flex space-x-4">
+                                <a href="https://react-j8lfxjrj.stackblitz.io/" 
+                                   target="_blank"
+                                   class="px-6 py-3 bg-gradient-to-r from-purple-500 to-pink-500 text-white rounded-lg font-bold hover:shadow-xl transition-all duration-300 inline-flex items-center">
+                                    <i class="fas fa-chalkboard-teacher mr-3"></i>
+                                    Acceder al Asistente IA
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <p class="text-gray-500 text-sm mt-3 text-center">
+                        El Asistente IA proporciona: Planeaciones, actividades diferenciadas, recursos multimedia y rúbricas personalizadas
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="mt-20 pt-8 border-t border-gray-200 text-center">
+            <p class="text-gray-600 mb-2">IED Evelyn Abuchaibe de Daes - Departamento de Lengua Castellana</p>
+            <p class="text-gray-500 text-sm">© 2024 Macro Currículo STEAM Bilingüe - Todos los derechos reservados</p>
+        </footer>
+
+    </div>
+
+    <script>
+        // Script para el efecto de flip cards
+        document.querySelectorAll('.flip-card').forEach(card => {
+            card.addEventListener('click', function() {
+                this.classList.toggle('flipped');
+            });
+        });
+
+        // Navegación suave
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+    
+  </body>
+  
+</html>
